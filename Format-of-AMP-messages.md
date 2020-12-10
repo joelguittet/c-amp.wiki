@@ -33,4 +33,6 @@ Several types of data are defined:
 
 Important note: bigint is not tested and we don't know if the endianness should be LSB or MSB.
 
-No separator is used between length/data pairs.
+No separator is used between length/data pairs. There is virtually no limit to the size of the message.
+
+`encoder` and `decoder` examples provide a nice demonstration of the frame format.
