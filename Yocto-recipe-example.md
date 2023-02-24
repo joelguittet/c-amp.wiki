@@ -8,7 +8,7 @@ AUTHOR = "Joel Guittet"
 HOMEPAGE = "https://github.com/joelguittet/c-amp"
 SECTION = "libs"
 LICENSE = "MIT"
-LIC_FILES_CHKSUM = "file://LICENSE;md5=69f6c60655b137621ee252a0f2cdb692"
+LIC_FILES_CHKSUM = "file://LICENSE;md5=d6213ded11c7e97f3ef6e8fe5e5b7052"
 
 inherit cmake pkgconfig
 
